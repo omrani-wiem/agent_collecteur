@@ -9,6 +9,7 @@ __pycache__/
 *.log
 *.tmp
 *.bak
+.env
 
 # Sorties de pipeline
 risques_adresse.json
@@ -18,3 +19,4 @@ risques_adresse.json
 .idea/
 .DS_Store
 Thumbs.db
+
