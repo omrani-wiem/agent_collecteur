@@ -1,0 +1,20 @@
+# Environnements Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Fichiers générés localement
+*.log
+*.tmp
+*.bak
+
+# Sorties de pipeline
+risques_adresse.json
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
