@@ -1,4 +1,6 @@
 requests>=2.31.0
+fastapi
+uvicorn
 
 # À ajouter uniquement quand vous branchez Copernicus (Climate Data Store) :
 # cdsapi>=0.7.0
