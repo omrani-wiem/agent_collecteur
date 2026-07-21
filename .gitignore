@@ -20,3 +20,4 @@ risques_adresse.json
 .DS_Store
 Thumbs.db
 
+git remote add origin https://github.com/omrani-wiem/agent_collecteur.git
